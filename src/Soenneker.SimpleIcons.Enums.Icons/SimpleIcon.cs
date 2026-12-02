@@ -1622,6 +1622,10 @@ public enum SimpleIconEnum
     /// </summary>
     Brave,
     /// <summary>
+    /// Represents the braveorigin value.
+    /// </summary>
+    Braveorigin,
+    /// <summary>
     /// Represents the breaker value.
     /// </summary>
     Breaker,
