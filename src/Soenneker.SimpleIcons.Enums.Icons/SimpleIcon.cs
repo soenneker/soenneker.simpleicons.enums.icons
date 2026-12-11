@@ -12514,6 +12514,10 @@ public enum SimpleIconEnum
     /// </summary>
     Turbo,
     /// <summary>
+    /// Represents the turbopack value.
+    /// </summary>
+    Turbopack,
+    /// <summary>
     /// Represents the turborepo value.
     /// </summary>
     Turborepo,
