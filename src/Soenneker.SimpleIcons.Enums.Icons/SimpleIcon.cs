@@ -10938,6 +10938,10 @@ public enum SimpleIconEnum
     /// </summary>
     Simpleiconscdn,
     /// <summary>
+    /// Represents the simpleiconsstandard value.
+    /// </summary>
+    Simpleiconsstandard,
+    /// <summary>
     /// Represents the simplelocalize value.
     /// </summary>
     Simplelocalize,
