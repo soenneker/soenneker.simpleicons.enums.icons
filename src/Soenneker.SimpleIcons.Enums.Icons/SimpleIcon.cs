@@ -10966,6 +10966,10 @@ public enum SimpleIconEnum
     /// </summary>
     Singaporeairlines,
     /// <summary>
+    /// Represents the singlepath value.
+    /// </summary>
+    Singlepath,
+    /// <summary>
     /// Represents the singlestore value.
     /// </summary>
     Singlestore,
