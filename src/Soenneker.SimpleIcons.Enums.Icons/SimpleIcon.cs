@@ -1314,6 +1314,10 @@ public enum SimpleIconEnum
     /// </summary>
     Bereal,
     /// <summary>
+    /// Represents the beszel value.
+    /// </summary>
+    Beszel,
+    /// <summary>
     /// Represents the betfair value.
     /// </summary>
     Betfair,
